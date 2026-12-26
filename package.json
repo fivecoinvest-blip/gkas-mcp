@@ -2,8 +2,20 @@
   "name": "gkas-mcp",
   "version": "1.0.0",
   "private": false,
-  "description": "GKAS Payments MCP server: demo tools and integration guide for Philippine B2B payments (GCash, Maya, bank payout, signed webhooks). Demo only; live API requires an approved merchant account.",
+  "description": "GKAS Payments MCP server: demo tools and integration guide for Philippine payment gateway integration (GCash, Maya, QRPh, bank payouts, signed webhooks). Demo only; live API requires an approved merchant account.",
   "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "philippines",
+    "payment-gateway",
+    "gcash",
+    "maya",
+    "qrph",
+    "payout-api",
+    "webhook"
+  ],
   "type": "module",
   "engines": {
     "node": ">=20"
