@@ -5,6 +5,7 @@
 > **DEMO + GUIDE ONLY.** No tool on this server moves real money. Every payment tool returns example output with `demo: true`. Live payments must be called from your own backend with an approved merchant API key.
 
 - **Hosted MCP endpoint:** `https://gpay.fun/mcp`
+- **AI/LLM guide (llms.txt):** [`https://gpay.fun/llms.txt`](https://gpay.fun/llms.txt)
 - **Transport:** Streamable HTTP
 - **Authentication:** none on the hosted server (demo + guide only)
 - **Live REST API base URL:** `https://gpay.fun/api/v1`
@@ -51,6 +52,13 @@ Add this remote MCP server to your AI client:
 ```
 
 Ask the AI to call `get_integration_guide` first. It returns the full guide for approval, API key, pay-in, payout, IP whitelist, webhooks, deployment, and error codes.
+
+### For AI agents and crawlers
+
+- **llms.txt:** [`https://gpay.fun/llms.txt`](https://gpay.fun/llms.txt) — short guide for LLMs, with the MCP URL, tool list, and live API info.
+- **MCP info page:** [`https://gpay.fun/mcp`](https://gpay.fun/mcp) — open in a browser for connection details.
+- **robots.txt:** `https://gpay.fun/robots.txt` — links to `/llms.txt` and `/mcp`.
+- **Sitemap:** `https://gpay.fun/sitemap.xml`
 
 ### Example prompts
 
